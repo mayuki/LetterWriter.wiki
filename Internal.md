@@ -17,9 +17,17 @@
 
 ## テキストのフォーマッティング
 - TextFormatter: TextSourceを元にテキストのレイアウト・フォーマットを行い、TextLineを返す
+- TextModifierScope: TextModifierを元にスタイルのスコープを保持するクラス(ネスト可能)
 - GlyphProvider: Glyph(文字)を取り出すプロバイダークラス
   - Glyph: フォントから取り出した文字の情報
 
 ## フォーマット済みのテキスト
 - TextLine: フォーマット済みのテキストを保持する一行を表すクラス
   - GlyphPlacement: Glyphの位置を保持するクラス
+
+# プラットフォーム依存
+- IGlyph
+- GlyphProvider
+- TextFormatter
+- TextModifier
+- TextModifierScope
