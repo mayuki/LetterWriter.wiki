@@ -12,6 +12,8 @@
 
 そして何らかのオブジェクトに貼り付け、```LetterWriterText``` コンポーネントの ```ExtensibilityProvider``` プロパティに差し込みます。
 
+
+## ```pyonpyon``` 要素を作って、心ぴょんぴょん可能なテキストを生成する雑な例
 ```csharp
 using System;
 using System.Collections.Generic;
